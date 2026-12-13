@@ -123,7 +123,7 @@ Each boss has its own arena and its own music. The stairs are always placed far 
 
 ## Run it locally
 
-Just open `index.html` in a modern browser. For the full experience (web app manifest and icons), serve the folder over HTTP instead:
+Just open `index.html` in a modern browser.
 
 ```bash
 python3 -m http.server 8000
