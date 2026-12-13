@@ -125,20 +125,6 @@ Each boss has its own arena and its own music. The stairs are always placed far 
 
 Just open `index.html` in a modern browser. For the full experience (web app manifest and icons), serve the folder over HTTP instead:
 
-```bash
-python3 -m http.server 8000
-# then visit http://localhost:8000
-```
-
-## Publish on GitHub Pages
-
-1. Create a repository named **Ember-Depths** and upload everything in this folder (keep the folder structure).
-2. In the repository, go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, pick the `main` branch and the `/ (root)` folder, then save.
-4. After a minute or so the game is live at **https://jgreene510.github.io/Ember-Depths/**
-
-The included `.nojekyll` file tells GitHub Pages to serve the files exactly as they are.
-
 ## What's in the box
 
 ```
