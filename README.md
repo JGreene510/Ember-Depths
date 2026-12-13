@@ -10,7 +10,7 @@
 
 ### [▶ Play it now](https://jgreene510.github.io/Ember-Depths/)
 
-<sub>Designed with AI, Direction by John Greene</sub>
+<sub>Designed by AI, Directed by John Greene</sub>
 
 <img src="docs/screenshots/title-screen.jpg" alt="Ember Depths title screen" width="760">
 
@@ -74,11 +74,11 @@ Find the stairs on each floor, fight what lies between you and them, and keep go
 | Move / sidestep | `W` `S` / `A` `D` | Left stick | On-screen arrows |
 | Turn | `Q` `E`, arrow keys, or mouse | Right stick | Drag the view |
 | Strike | `Space` or left click | `RT` or `A` | Strike button |
-| Cast spell | `F` or right click | `LT` or `B` | Cast button |
-| Choose spell | `1` `2` `3` | `LB` / `RB` | Spell button |
-| Pause | `P` | Select | Pause button |
+| Cast spell | `F` or right click | `LT`, `B` or `X` | Cast button |
+| Choose spell | `1` `2` `3` | `LB` / `RB` (or D-pad left / right) | Spell button |
+| Pause | `P` | Back (Select) in play, Start to resume | Pause button |
 | Character window | `C` | | |
-| Mute | `M` | Back | |
+| Mute | `M` | Back (Select) on menus and cutscenes | |
 | Restart | `R` | | |
 
 Click the game view to capture the mouse for mouse-look (`Esc` releases it).
@@ -125,6 +125,20 @@ Each boss has its own arena and its own music. The stairs are always placed far 
 
 Just open `index.html` in a modern browser. For the full experience (web app manifest and icons), serve the folder over HTTP instead:
 
+```bash
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
+
+## Publish on GitHub Pages
+
+1. Create a repository named **Ember-Depths** and upload everything in this folder (keep the folder structure).
+2. In the repository, go to **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**, pick the `main` branch and the `/ (root)` folder, then save.
+4. After a minute or so the game is live at **https://jgreene510.github.io/Ember-Depths/**
+
+The included `.nojekyll` file tells GitHub Pages to serve the files exactly as they are.
+
 ## What's in the box
 
 ```
@@ -151,7 +165,7 @@ docs/screenshots/        Screenshots used in this README
 
 ## Credits
 
-**Designed with AI, Direction by John Greene.**
+**Designed by AI, Directed by John Greene.**
 
 Play it here: **https://jgreene510.github.io/Ember-Depths/**
 
