@@ -97,7 +97,7 @@ Find the wand on floor 1. Frost and storm turn up on the next two floors. Spells
 
 A hooded merchant waits at the foot of every staircase. Spend gold on healing and mana draughts, sharper blades, better armor, extra health and mana, and brass keys for locked vaults. Your game is saved automatically every time the merchant's shop closes, and a **Continue** button appears on the title screen next time.
 
-### The floors
+### The floors 
 
 | Floors | What to expect |
 |---|---|
