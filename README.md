@@ -159,7 +159,3 @@ docs/screenshots/        Screenshots used in this README
 **Designed by AI, Directed by John Greene.**
 
 Play it here: **https://jgreene510.github.io/Ember-Depths/**
-
-## License
-
-No license has been chosen yet. Until one is added, all rights are reserved by the author.
